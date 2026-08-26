@@ -1,0 +1,11 @@
+# Compiled output
+bin/
+*.class
+
+# Local Claude Code guidance — not published
+CLAUDE.md
+
+# OS / OneDrive cruft
+Thumbs.db
+Desktop.ini
+.DS_Store
